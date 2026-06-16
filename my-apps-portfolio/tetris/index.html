@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>經典俄羅斯方塊</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <a href="../index.html" class="back-btn">← 返回應用總覽</a>
+        
+        <h2>經典俄羅斯方塊</h2>
+        
+        <div class="score-board">
+            分數：<span id="score">0</span>
+        </div>
+
+        <div class="canvas-container">
+            <canvas id="tetris" width="240" height="400"></canvas>
+            <div id="game-over-screen" class="game-over hidden">
+                <p>GAME OVER</p>
+                <button onclick="resetGame()">重新開始</button>
+            </div>
+        </div>
+
+        <div class="controls-info">
+            <p class="desktop-info">💻 電腦操作：← → 移動 / ↑ 旋轉 / ↓ 加速</p>
+            
+            <div class="mobile-controls">
+                <button class="ctrl-btn" onclick="moveLeft()">←</button>
+                <button class="ctrl-btn" onclick="rotate()">↑</button>
+                <button class="ctrl-btn" onclick="moveRight()">→</button>
+                <button class="ctrl-btn drop" onclick="moveDown()">↓</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

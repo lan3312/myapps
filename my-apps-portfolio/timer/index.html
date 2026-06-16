@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>高效倒數計時器</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <a href="../index.html" class="back-btn">← 返回應用總覽</a>
+        
+        <h2>高效倒數計時器</h2>
+        <p class="subtitle">專注工作與休息的時間管理大師</p>
+
+        <div class="mode-container">
+            <button class="mode-btn active" onclick="setTimer(25, 0, this)">番茄鐘 (25m)</button>
+            <button class="mode-btn" onclick="setTimer(5, 0, this)">短休息 (5m)</button>
+            <button class="mode-btn" onclick="setTimer(15, 0, this)">長休息 (15m)</button>
+        </div>
+
+        <div class="timer-display">
+            <span id="minutes">25</span>:<span id="seconds">00</span>
+        </div>
+
+        <div class="custom-input">
+            <input type="number" id="custom-minutes" placeholder="分" min="0" max="999">
+            <span>分</span>
+            <button onclick="applyCustomTime()">設定</button>
+        </div>
+
+        <div class="control-container">
+            <button id="start-btn" class="ctrl-btn start" onclick="toggleTimer()">開始</button>
+            <button class="ctrl-btn reset" onclick="resetTimer()">重設</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

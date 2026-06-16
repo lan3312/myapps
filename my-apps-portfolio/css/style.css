@@ -1,0 +1,101 @@
+/* 基本重設 */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: sans-serif;
+    /* 核心修改：換成現代感藍色漸層背景 */
+    background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 50%, #3b82f6 100%);
+    /* 確保漸層能完美填滿整個螢幕高度 */
+    min-height: 100vh;
+    color: #333;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 40px;
+    margin-top: 20px;
+}
+
+header h1 {
+    /* 核心修改：將標題改為白色，在深色漸層下才看得清楚 */
+    color: #ffffff;
+    margin-bottom: 12px;
+    font-size: 2.5rem;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+header p {
+    /* 核心修改：副標題改為半透明白，增加層次感 */
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 1.1rem;
+}
+
+/* RWD 卡片網格 */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+/* 卡片基礎樣式與微調 */
+.card {
+    background: rgba(255, 255, 255, 0.95); /* 微調：讓卡片帶有一點點剔透感 */
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover 懸停效果 */
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 35px rgba(0, 0, 0, 0.3);
+}
+
+.card-content {
+    padding: 25px;
+}
+
+.card-content h2 {
+    margin-bottom: 12px;
+    font-size: 1.4rem;
+    color: #1e293b;
+}
+
+.card-content p {
+    color: #64748b;
+    margin-bottom: 25px;
+    font-size: 0.95rem;
+    min-height: 45px;
+    line-height: 1.5;
+}
+
+/* 按鈕樣式 */
+.card-btn {
+    display: block;
+    text-align: center;
+    background-color: #2563eb;
+    color: white;
+    text-decoration: none;
+    padding: 12px;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.card-btn:hover {
+    background-color: #1d4ed8;
+}
+
+.card-btn:active {
+    transform: scale(0.98); /* 點擊按鈕時有微微按下去的動態反饋 */
+}

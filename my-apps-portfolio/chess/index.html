@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>雙人網頁西洋棋</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <a href="../index.html" class="back-btn">← 返回應用總覽</a>
+        
+        <h2>雙人網頁西洋棋</h2>
+        
+        <div class="status-bar">
+            當前回合：<span id="turn-text" class="white-turn">白方 (White)</span>
+        </div>
+
+        <div id="chessboard" class="board"></div>
+
+        <div class="game-info">
+            <p>💡 點擊選取己方棋子，再點擊目標格子即可移動。雙人輪流操作。</p>
+            <button class="restart-btn" onclick="initGame()">重新一局</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

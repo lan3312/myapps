@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>前端觀念互動測驗</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <a href="../index.html" class="back-btn">← 返回應用總覽</a>
+        
+        <h2>前端觀念互動測驗</h2>
+        <p class="subtitle">挑戰一下你的 HTML、CSS 與 JavaScript 核心觀念！</p>
+
+        <div id="quiz-box">
+            <div class="quiz-header">
+                <span id="progress-text">問題 1 / 3</span>
+                <span id="score-live">目前得分: 0</span>
+            </div>
+            
+            <div id="question-text" class="question">問題載入中...</div>
+            
+            <div id="options-container" class="options-grid">
+                </div>
+            
+            <button id="next-btn" class="next-btn hidden" onclick="loadNextQuestion()">下一題 →</button>
+        </div>
+
+        <div id="result-box" class="result-screen hidden">
+            <div class="trophy">🏆</div>
+            <h3>測驗挑戰完成！</h3>
+            <div class="final-score">你的總分是：<span id="total-score">0</span> 分</div>
+            <p id="evaluation-text" class="evaluation">評語載入中...</p>
+            <button class="restart-btn" onclick="restartQuiz()">再挑戰一次</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

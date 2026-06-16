@@ -1,0 +1,167 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: sans-serif;
+    /* 使用充滿活力與智慧感的翠綠到深藍漸層 */
+    background: linear-gradient(135deg, #111827 0%, #065f46 50%, #047857 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.app-container {
+    background: #ffffff;
+    width: 100%;
+    max-width: 500px;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+}
+
+.back-btn {
+    display: inline-block;
+    color: #64748b;
+    text-decoration: none;
+    font-size: 0.9rem;
+    margin-bottom: 20px;
+}
+.back-btn:hover {
+    color: #047857;
+}
+
+h2 {
+    color: #1e293b;
+    font-size: 1.6rem;
+    margin-bottom: 6px;
+}
+
+.subtitle {
+    color: #64748b;
+    font-size: 0.9rem;
+    margin-bottom: 25px;
+    line-height: 1.4;
+}
+
+/* 題目頂部進度條與得分 */
+.quiz-header {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.9rem;
+    color: #64748b;
+    margin-bottom: 15px;
+    font-weight: bold;
+    border-bottom: 1px solid #f1f5f9;
+    padding-bottom: 10px;
+}
+
+/* 題目文字 */
+.question {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #1e293b;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+/* 選項按鈕排版 */
+.options-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.option-btn {
+    width: 100%;
+    padding: 14px;
+    background-color: #f8fafc;
+    border: 2px solid #e2e8f0;
+    border-radius: 8px;
+    text-align: left;
+    font-size: 1rem;
+    color: #334155;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.option-btn:hover:not([disabled]) {
+    background-color: #f1f5f9;
+    border-color: #cbd5e1;
+}
+
+/* 答題狀態顏色：正確綠色、錯誤紅色 */
+.option-btn.correct {
+    background-color: #d1fae5 !important;
+    border-color: #10b981 !important;
+    color: #065f46 !important;
+    font-weight: bold;
+}
+
+.option-btn.wrong {
+    background-color: #fee2e2 !important;
+    border-color: #ef4444 !important;
+    color: #991b1b !important;
+}
+
+/* 下一題與重新挑戰按鈕 */
+.next-btn, .restart-btn {
+    width: 100%;
+    padding: 14px;
+    background-color: #047857;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.next-btn:hover { background-color: #065f46; }
+.restart-btn { background-color: #2563eb; margin-top: 20px; }
+.restart-btn:hover { background-color: #1d4ed8; }
+
+.hidden {
+    display: none !important;
+}
+
+/* 結算畫面 */
+.result-screen {
+    text-align: center;
+    padding: 20px 0;
+    animation: scaleUp 0.4s ease-out;
+}
+
+@keyframes scaleUp {
+    from { opacity: 0; transform: scale(0.95); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+.trophy {
+    font-size: 4rem;
+    margin-bottom: 15px;
+}
+
+.final-score {
+    font-size: 1.4rem;
+    margin: 15px 0;
+    color: #1e293b;
+}
+
+#total-score {
+    font-size: 2.2rem;
+    font-weight: bold;
+    color: #2563eb;
+}
+
+.evaluation {
+    color: #475569;
+    font-size: 1rem;
+    line-height: 1.5;
+}
